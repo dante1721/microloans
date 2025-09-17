@@ -2,9 +2,9 @@
 
 return [
     'class' => 'yii\db\Connection',
-    'dsn' => 'mysql:host=localhost;dbname=yii2basic',
-    'username' => 'root',
-    'password' => '',
+    'dsn' => getenv('POSTGRES_DSN'),
+    'username' => getenv('POSTGRES_USER'),
+    'password' => getenv('POSTGRES_PASSWORD'),
     'charset' => 'utf8',
 
     // Schema cache options (for production environment)
