@@ -1,5 +1,7 @@
 <?php
 
+use app\components\requests\Pipeline;
+
 /**
  * This class only exists here for IDE (PHPStorm/Netbeans/...) autocompletion.
  * This file is never included anywhere.
@@ -21,7 +23,8 @@ class Yii {
 /**
  * @property yii\rbac\DbManager $authManager 
  * @property \yii\web\User|__WebUser $user
- * 
+ * @property Pipeline $requestsPipeline
+ *
  */
 class __Application {
 }
