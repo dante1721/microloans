@@ -57,11 +57,45 @@ class SiteController extends Controller
     /**
      * Displays homepage.
      *
-     * @return string
+     * @return array
      */
-    public function actionIndex()
+    public function actionIndex(): array
     {
-        return $this->render('index');
+        return [
+            'title' => 'Rest api',
+            'endpoints' => [
+                [
+                    'uri' => '/requests/create',
+                    'method' => 'POST',
+                    'payload' => [
+                        "user_id" => "int",
+                        "amount" => "int",
+                        "term" => "int",
+                    ],
+                    'successResponseExample' => [
+                        'result' => true,
+                        'code' => 201,
+                        'id' => 42,
+                    ],
+                    'errorResponseExample' => [
+                        'result' => false,
+                    ],
+                ],
+                [
+                    'uri' => '/proccessor',
+                    'method' => 'GET',
+                    'args' => [
+                        "delay" => "int",
+                    ],
+                    'successResponseExample' => [
+                        'result' => true,
+                    ],
+                    'errorResponseExample' => [
+                        'result' => false,
+                    ],
+                ],
+            ],
+        ];
     }
 
     /**
