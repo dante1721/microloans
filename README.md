@@ -32,3 +32,5 @@ docker-compose --env-file .env.docker up
 ````
 make init
 ````
+
+Срок выполнения - 2 дня
